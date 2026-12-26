@@ -1,0 +1,268 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+
+        <button id="theme-toggle" class="theme-toggle" aria-label="Switch theme">
+        ☀️
+        </button>
+
+        <h2 class="logo">MyPortfolio</h2>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+    </nav>
+
+    
+<section id="home" class="hero">
+
+    <div class="hero-content">
+
+        <h3>Hello, I'm</h3>
+
+        <h1>DURGA PRASAD PAMARTHI</h1>
+
+        <h2>Aspiring Software Developer</h2>
+
+        <p>
+            I am passionate about programming and web development.
+            I enjoy building creative projects and learning new technologies.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#projects" class="btn">View My Projects</a>
+
+            
+<a href="resume.pdf" download="Durga_Prasad_Resume.pdf" class="btn">
+  Download Resume
+</a>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+    
+<section id="about" class="about">
+
+    <h1 class="section-title">About Me</h1>
+
+    <div class="about-container">
+
+        <div class="about-image">
+            <img src="profile.png" alt="My Profile Photo">
+        </div>
+
+        <div class="about-content">
+
+            <h2>Hello! I'm DURGA PRASAD PAMARTHI</h2>
+
+            <h3>Aspiring Software Developer</h3>
+
+            <p>
+                I am a passionate and motivated individual
+                interested in software development and programming.
+                I enjoy learning new technologies and building
+                creative solutions to real-world problems.
+            </p>
+
+            <p>
+                I have knowledge of Python, Java, HTML and CSS.
+                I am continuously improving my technical skills
+                and looking forward to starting my career
+                in the software industry.
+            </p>
+
+            <div class="about-details">
+                <p><strong>Education:</strong> B.Tech</p>
+                <p><strong>Interests:</strong> Coding & Web Development</p>
+                <p><strong>Career Goal:</strong> Software Developer</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+    
+<section id="skills" class="skills">
+
+    <h1 class="section-title">My Technical Skills</h1>
+
+    <div class="skills-container">
+
+        <div class="skill-card">
+            <h2>Python</h2>
+            <div class="progress-bar">
+                <div class="progress python"></div>
+            </div>
+            <p>Beginner</p>
+        </div>
+
+        <div class="skill-card">
+            <h2>Java</h2>
+            <div class="progress-bar">
+                <div class="progress java"></div>
+            </div>
+            <p>Beginner</p>
+        </div>
+
+        <div class="skill-card">
+            <h2>HTML</h2>
+            <div class="progress-bar">
+                <div class="progress html"></div>
+            </div>
+            <p>Beginner</p>
+        </div>
+
+        <div class="skill-card">
+            <h2>CSS</h2>
+            <div class="progress-bar">
+                <div class="progress css"></div>
+            </div>
+            <p>Beginner</p>
+        </div>
+
+        <div class="skill-card">
+            <h2>JavaScript</h2>
+            <div class="progress-bar">
+                <div class="progress javascript"></div>
+            </div>
+            <p>Learning</p>
+        </div>
+
+        <div class="skill-card">
+            <h2>MySQL</h2>
+            <div class="progress-bar">
+                <div class="progress mysql"></div>
+            </div>
+            <p>Learning</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+    
+<section id="projects" class="projects">
+
+    <h1 class="section-title">My Projects</h1>
+
+    <div class="projects-container">
+
+        <!-- Project 1 -->
+
+        <div class="project-card">
+
+            <img src="project1.jpg" alt="Traffic Management Project">
+
+            <div class="project-info">
+
+                <h2>Density Based Traffic Light Control using IoT</h2>
+
+                <p>
+                    An IoT-based traffic management system that
+                    detects vehicle density and automatically
+                    adjusts traffic signal timing to reduce
+                    congestion and waiting time.
+                </p>
+
+                <div class="tech-stack">
+                    <span>Arduino UNO</span>
+                    <span>IR Sensor</span>
+                    <span>MQ-135</span>
+                    <span>Arduino IDE</span>
+                </div>
+
+                <a href="#" class="project-btn">View Project</a>
+
+            </div>
+
+        </div>
+
+
+</section>
+
+
+<section id="achievements" class="achievements">
+
+    <h1 class="section-title">My Learning Journey</h1>
+
+    <div class="achievements-container">
+
+        <div class="achievement-card">
+            <h2>💻 Programming</h2>
+            <p>
+                Learning Python and Java to improve
+                my programming and problem-solving skills.
+            </p>
+        </div>
+
+        <div class="achievement-card">
+            <h2>🌐 Web Development</h2>
+            <p>
+                Learning HTML, CSS and JavaScript
+                to build interactive websites.
+            </p>
+        </div>
+
+        <div class="achievement-card">
+            <h2>🚦 Academic Project</h2>
+            <p>
+                Developed Density Based Traffic Light
+                Control using IoT as an academic project.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Contact Section -->
+
+
+<form id="contact-form" class="contact-form">
+  <input type="text" id="name" placeholder="Your Name" required>
+
+  <input type="email" id="email" placeholder="Your Email" required>
+
+  <input type="text" id="subject" placeholder="Subject" required>
+
+  <textarea id="message" placeholder="Your Message" rows="6" required></textarea>
+
+  <button type="submit">Send Message</button>
+</form>
+
+<footer class="footer">
+
+    <p>
+        © 2026 DURGA PRASAD PAMARTHI. All Rights Reserved.
+    </p>
+
+    <p>Designed & Developed by Me ❤️</p>
+
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
