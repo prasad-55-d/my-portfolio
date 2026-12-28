@@ -94,13 +94,3 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 });
 
-// Hide loading screen after page loads
-window.addEventListener("load", () => {
-    const loader = document.getElementById("loader");
-
-    if (loader) {
-        setTimeout(() => {
-            loader.classList.add("loader-hidden");
-        }, 500);
-    }
-});
